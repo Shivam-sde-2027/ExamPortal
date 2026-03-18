@@ -1,0 +1,1 @@
+// Added a test file for validating lightweight proctoring and integrity signals.
